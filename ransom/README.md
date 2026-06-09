@@ -64,8 +64,8 @@ ids_project/
 ## config.py — Path Setup
 Open `config.py` and set `BASE_DIR` to your project folder:
 ```python
-BASE_DIR = r"C:\Users\YourName\ids_project"   # Windows
-BASE_DIR = "/home/yourname/ids_project"        # Mac/Linux
+BASE_DIR = r"C:\Users\YourName\ransom"   # Windows
+BASE_DIR = "/home/yourname/ransom"        # Mac/Linux
 ```
 Everything else is automatic.
 
