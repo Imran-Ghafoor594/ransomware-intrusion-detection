@@ -1,0 +1,33 @@
+=================================================================
+NETWORK INTRUSION DETECTION — EVALUATION REPORT
+Dataset: friday.csv
+=================================================================
+
+RANDOM FOREST
+----------------------------------------
+                    precision    recall  f1-score   support
+
+            BENIGN       1.00      0.99      1.00     44621
+            Botnet       0.37      0.50      0.42     14738
+Botnet - Attempted       0.62      0.50      0.55     24643
+              DDoS       1.00      1.00      1.00       114
+          Portscan       0.99      1.00      1.00       629
+
+          accuracy                           0.76     84745
+         macro avg       0.80      0.80      0.79     84745
+      weighted avg       0.78      0.76      0.77     84745
+
+
+LOGISTIC REGRESSION
+----------------------------------------
+                    precision    recall  f1-score   support
+
+            BENIGN       1.00      0.93      0.96     44621
+            Botnet       0.34      0.41      0.37     14738
+Botnet - Attempted       0.56      0.37      0.45     24643
+              DDoS       1.00      1.00      1.00       114
+          Portscan       0.07      1.00      0.13       629
+
+          accuracy                           0.68     84745
+         macro avg       0.59      0.74      0.58     84745
+      weighted avg       0.75      0.68      0.71     84745
